@@ -1,0 +1,6 @@
+work_dir: "{本プロジェクトのパス}"
+
+dirs:
+  input_dir: "{work_dirのパス}/data/inputs"
+  intermediate_dir: "{work_dirのパス}/data/intermediates"
+  output_dir: "{work_dirのパス}/data/outputs"

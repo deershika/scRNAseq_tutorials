@@ -1,0 +1,9 @@
+data/
+.venv/
+notebooks/.ipynb_checkpoints/
+notebooks/cache/
+notebooks/figures/
+.ipynb_checkpoints/
+.python-version
+uv.lock
+cfg.yaml

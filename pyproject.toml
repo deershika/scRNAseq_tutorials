@@ -1,0 +1,15 @@
+[project]
+name = "redpy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anndata>=0.12.2",
+    "igraph>=0.11.9",
+    "jupyterlab>=4.4.6",
+    "leidenalg>=0.10.2",
+    "pooch>=1.8.2",
+    "scanpy>=1.11.4",
+    "scvelo>=0.3.3",
+]
